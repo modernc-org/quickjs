@@ -24,7 +24,7 @@
 // Geomeans of time/op relative to CCGO, lower number is better, n/a where not
 // measured yet. Detailed results are in the testdata/benchmarks directory.
 //
-//	CCGO: modernc.org/libquickjs@v0.15.0
+//	CCGO: modernc.org/libquickjs@v0.16.0
 //	GOJA: github.com/dop251/goja@v0.0.0-20261022125820-07c4b9d6265b
 //	 QJS: github.com/fastschema/qjs@v0.0.6
 //
@@ -41,7 +41,7 @@
 //	       freebsd/amd64    1.000    2.912    3.114    (qemu)
 //	       freebsd/arm64    1.000    3.153    2.399    (qemu)
 //	           linux/386    1.000    4.013  140.294    (qemu)
-//	         linux/amd64    1.000    3.222    2.792
+//	         linux/amd64    1.000    2.899    2.834
 //	           linux/arm    1.000    3.892  174.662
 //	         linux/arm64    1.000    2.705    2.495
 //	       linux/loong64    1.000    3.220   97.027
@@ -64,7 +64,7 @@
 //	       freebsd/amd64    1.000    2.732    2.988    (qemu)
 //	       freebsd/arm64    1.000    2.589    2.466    (qemu)
 //	           linux/386    1.000    3.510  140.152    (qemu)
-//	         linux/amd64    1.000    3.259    2.904
+//	         linux/amd64    1.000    3.285    2.948
 //	           linux/arm    1.000    3.520  164.853
 //	         linux/arm64    1.000    2.327    2.581
 //	       linux/loong64    1.000    2.239  128.774
