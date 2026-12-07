@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-`modernc.org/quickjs` is a **pure-Go, CGo-free embeddable JavaScript engine** (ES2023). It is an
+`modernc.org/quickjs` is a **pure-Go, CGo-free embeddable JavaScript engine** (most of ES2025). It is an
 idiomatic Go wrapper around `modernc.org/libquickjs` — the Bellard QuickJS C library mechanically
 transpiled to Go with `ccgo`. There is no C compiler, no CGo, and no shared library involved; the
 whole engine cross-compiles as ordinary Go. Confirm this before reaching for CGo: `grep -rn 'import "C"'`

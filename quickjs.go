@@ -4,9 +4,9 @@
 
 //go:generate go run generator.go
 
-// Package quickjs is a pure Go embeddable Javascript engine. It supports the
-// ECMA script 14 ([ES2023]) specification including modules, asynchronous
-// generators, proxies and BigInt.
+// Package quickjs is a pure Go embeddable Javascript engine. It supports most
+// of the ECMA script 16 ([ES2025]) specification including modules,
+// asynchronous generators, proxies and BigInt.
 //
 // See also the original [C QuickJS] library.
 //
@@ -115,7 +115,7 @@
 // 2025-10-10: Upgrade to QuickJS release 2025-09-13.
 //
 // [C QuickJS]: https://bellard.org/quickjs
-// [ES2023]: https://tc39.es/ecma262/2023/
+// [ES2025]: https://tc39.es/ecma262/2025/
 // [here]: https://modern-c.appspot.com/-/builder/?importpath=modernc.org%2fquickjs
 //
 // [modernc.org/libquickjs]: https://pkg.go.dev/modernc.org/libquickjs
