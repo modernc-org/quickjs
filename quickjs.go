@@ -39,7 +39,7 @@
 //	        darwin/amd64    1.000    2.642    2.228
 //	        darwin/arm64    1.000    2.507    2.296
 //	       freebsd/amd64    1.000    4.062    3.422    (qemu)
-//	       freebsd/arm64    1.000    2.969    2.312    (qemu)
+//	       freebsd/arm64    1.000    2.942    2.316    (qemu)
 //	           linux/386    1.000    3.594  139.026    (qemu)
 //	         linux/amd64    1.000    2.694    2.805
 //	           linux/arm    1.000    3.942  174.781
@@ -62,7 +62,7 @@
 //	        darwin/amd64    1.000    2.109    2.257
 //	        darwin/arm64    1.000    1.886    2.477
 //	       freebsd/amd64    1.000    2.261    2.881    (qemu)
-//	       freebsd/arm64    1.000    2.668    2.454    (qemu)
+//	       freebsd/arm64    1.000    2.531    2.456    (qemu)
 //	           linux/386    1.000    3.242  129.179    (qemu)
 //	         linux/amd64    1.000    2.403    2.716
 //	           linux/arm    1.000    3.549  165.517
