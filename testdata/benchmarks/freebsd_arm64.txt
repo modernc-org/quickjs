@@ -1,293 +1,293 @@
-# root go.mod sha256 094b7cc14aa8318376c06975bce18e94ecbe9d34e8e63f9a592df6eecf66b118
+# root go.mod sha256 8d596edbd3e135aec2a652392796a88b3e0c528c31347ba9e42604676de9e7ef
 date
-Wed Dec 23 15:00:04 CET 2026
+Fri Dec 25 00:00:03 CET 2026
 make -C ./compare benchmark
 go mod tidy
 go test -vet=off -timeout 24h -run @ -bench . -benchtime 5s | go run benchreport.go
 goos: freebsd
 goarch: arm64
 pkg: modernc.org/quickjs/compare
-BenchmarkCCGO/array_for.js-2         	  811633	      7434 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_for_in.js-2      	  222936	     26869 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_for_of.js-2      	  405364	     14835 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_hole_length_decr.js-2         	   21786	    278091 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_length_decr.js-2              	   26416	    216239 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_pop.js-2                      	   25234	    238375 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_prop_create.js-2              	   74012	     81401 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_push.js-2                     	   44192	    135416 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_read.js-2                     	16083230	       372.8 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_slice.js-2                    	   80810	     74632 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/array_write.js-2                    	18562306	       323.1 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/date_now.js-2                       	14568672	       412.9 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/empty_do_loop.js-2                  	171660698	        35.07 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/empty_down_loop.js-2                	171857046	        34.81 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/empty_down_loop2.js-2               	142430020	        42.08 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/empty_loop.js-2                     	170416671	        35.26 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/factorial10.js-2                    	       4	1598970036 ns/op	     320 B/op	       1 allocs/op
-BenchmarkCCGO/float_arith.js-2                    	   73761	     81497 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/float_toExponential.js-2            	 3597794	      1666 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/float_toFixed.js-2                  	 3983773	      1513 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/float_toPrecision.js-2              	 3617449	      1659 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/float_toString.js-2                 	 2507965	      2368 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/float_to_string.js-2                	 2954950	      2000 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/func_call.js-2                      	11007579	       544.7 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/func_closure_call.js-2              	10684890	       562.7 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/global_destruct.js-2                	 3226442	      1856 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/global_func_call.js-2               	10321311	       581.8 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/global_read.js-2                    	42706224	       140.2 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/global_write.js-2                   	39692337	       152.0 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/int_arith.js-2                      	   85916	     69477 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/int_toString.js-2                   	 5625990	      1068 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/int_to_string.js-2                  	 8058452	       740.5 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/int_to_string2.js-2                 	 9125905	       657.4 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/local_destruct.js-2                 	 2921580	      2056 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/map_set_bigint.js-2                 	    5587	   1056524 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/map_set_int.js-2                    	    8385	    714863 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/map_set_string.js-2                 	    4504	   1324654 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/math_min.js-2                       	   24813	    242756 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/prop_clone.js-2                     	 1000000	      5393 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/prop_create.js-2                    	 1321352	      4539 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/prop_delete.js-2                    	  728054	      8202 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/prop_read.js-2                      	29001627	       206.6 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/prop_update.js-2                    	21481465	       280.6 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/prop_write.js-2                     	34812306	       172.3 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/regexp_ascii.js-2                   	    6306	    966666 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/regexp_utf16.js-2                   	    6037	    979227 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_build1.js-2                  	   49174	    122556 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_build1x.js-2                 	   49178	    122171 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_build2.js-2                  	   24936	    240584 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_build2c.js-2                 	   46676	    128683 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_build3.js-2                  	   28257	    213079 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_build4.js-2                  	   23768	    253303 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_build_large1.js-2            	    1095	   5463260 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_build_large2.js-2            	    1110	   5396098 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_to_float.js-2                	13108879	       459.0 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/string_to_int.js-2                  	16537472	       364.1 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/typed_array_read.js-2               	13255842	       453.8 ns/op	       0 B/op	       0 allocs/op
-BenchmarkCCGO/typed_array_write.js-2              	12067394	       496.6 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/array_for.js-2                       	  280398	     21346 ns/op	       1 B/op	       0 allocs/op
-BenchmarkQJS/array_for_in.js-2                    	  130687	     45894 ns/op	       3 B/op	       0 allocs/op
-BenchmarkQJS/array_for_of.js-2                    	  322286	     18549 ns/op	       1 B/op	       0 allocs/op
-BenchmarkQJS/array_hole_length_decr.js-2          	   13525	    441310 ns/op	      41 B/op	       0 allocs/op
-BenchmarkQJS/array_length_decr.js-2               	   17908	    334988 ns/op	      31 B/op	       0 allocs/op
-BenchmarkQJS/array_pop.js-2                       	   23088	    261672 ns/op	      24 B/op	       0 allocs/op
-BenchmarkQJS/array_prop_create.js-2               	   17362	    343510 ns/op	      29 B/op	       0 allocs/op
-BenchmarkQJS/array_push.js-2                      	   25674	    233377 ns/op	      21 B/op	       0 allocs/op
-BenchmarkQJS/array_read.js-2                      	 4658427	      1288 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/array_slice.js-2                     	   73150	     81947 ns/op	       7 B/op	       0 allocs/op
-BenchmarkQJS/array_write.js-2                     	 2287939	      2621 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/date_now.js-2                        	12978933	       459.7 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/empty_do_loop.js-2                   	67283131	        89.06 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/empty_down_loop.js-2                 	69492632	        86.19 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/empty_down_loop2.js-2                	44984142	       133.0 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/empty_loop.js-2                      	66738586	        89.65 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/factorial10.js-2                     	       2	2794300310 ns/op	  135680 B/op	      27 allocs/op
-BenchmarkQJS/float_arith.js-2                     	   24757	    243199 ns/op	      20 B/op	       0 allocs/op
-BenchmarkQJS/float_toExponential.js-2             	 2265384	      2661 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/float_toFixed.js-2                   	 2452278	      2471 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/float_toPrecision.js-2               	 2311597	      2623 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/float_toString.js-2                  	 1703448	      3477 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/float_to_string.js-2                 	 1956505	      3018 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/func_call.js-2                       	 7944612	       755.8 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/func_closure_call.js-2               	 7962232	       753.7 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/global_destruct.js-2                 	 1000000	      5113 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/global_func_call.js-2                	 6595882	       912.5 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/global_read.js-2                     	14086855	       426.8 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/global_write.js-2                    	13584092	       441.0 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/int_arith.js-2                       	   32193	    184215 ns/op	      15 B/op	       0 allocs/op
-BenchmarkQJS/int_toString.js-2                    	 4827812	      1240 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/int_to_string.js-2                   	 6940076	       864.3 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/int_to_string2.js-2                  	 6309039	       960.6 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/local_destruct.js-2                  	  344350	     17328 ns/op	       1 B/op	       0 allocs/op
-BenchmarkQJS/map_set_bigint.js-2                  	     196	  30402845 ns/op	    2596 B/op	       0 allocs/op
-BenchmarkQJS/map_set_int.js-2                     	     350	  17056902 ns/op	    1454 B/op	       0 allocs/op
-BenchmarkQJS/map_set_string.js-2                  	    3645	   1636667 ns/op	     139 B/op	       0 allocs/op
-BenchmarkQJS/math_min.js-2                        	   18177	    330891 ns/op	      27 B/op	       0 allocs/op
-BenchmarkQJS/prop_clone.js-2                      	  663196	      8959 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/prop_create.js-2                     	  575188	     10375 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/prop_delete.js-2                     	  424338	     14063 ns/op	       1 B/op	       0 allocs/op
-BenchmarkQJS/prop_read.js-2                       	12292891	       487.9 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/prop_update.js-2                     	 7413028	       820.6 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/prop_write.js-2                      	15526873	       386.1 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/regexp_ascii.js-2                    	    1321	   4534805 ns/op	     422 B/op	       0 allocs/op
-BenchmarkQJS/regexp_utf16.js-2                    	    1317	   4549492 ns/op	     423 B/op	       0 allocs/op
-BenchmarkQJS/string_build1.js-2                   	   16634	    360729 ns/op	      30 B/op	       0 allocs/op
-BenchmarkQJS/string_build1x.js-2                  	   16334	    366695 ns/op	      31 B/op	       0 allocs/op
-BenchmarkQJS/string_build2.js-2                   	   15096	    397158 ns/op	      34 B/op	       0 allocs/op
-BenchmarkQJS/string_build2c.js-2                  	   15350	    390930 ns/op	      33 B/op	       0 allocs/op
-BenchmarkQJS/string_build3.js-2                   	   15049	    398594 ns/op	      34 B/op	       0 allocs/op
-BenchmarkQJS/string_build4.js-2                   	   14750	    406588 ns/op	      34 B/op	       0 allocs/op
-BenchmarkQJS/string_build_large1.js-2             	     126	  47460609 ns/op	   19361 B/op	       0 allocs/op
-BenchmarkQJS/string_build_large2.js-2             	      81	  72349424 ns/op	   30117 B/op	       0 allocs/op
-BenchmarkQJS/string_to_float.js-2                 	 9090278	       659.4 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/string_to_int.js-2                   	10354089	       584.5 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/typed_array_read.js-2                	 4667490	      1285 ns/op	       0 B/op	       0 allocs/op
-BenchmarkQJS/typed_array_write.js-2               	 2279116	      2634 ns/op	       0 B/op	       0 allocs/op
-BenchmarkGOJA/array_for.js-2                      	  224840	     26579 ns/op	     672 B/op	      79 allocs/op
-BenchmarkGOJA/array_for_in.js-2                   	   62676	    119944 ns/op	   24977 B/op	     759 allocs/op
-BenchmarkGOJA/array_for_of.js-2                   	  247095	     24225 ns/op	     920 B/op	      84 allocs/op
-BenchmarkGOJA/array_hole_length_decr.js-2         	   14359	    417731 ns/op	   65053 B/op	    1750 allocs/op
-BenchmarkGOJA/array_length_decr.js-2              	   10000	    662675 ns/op	  102888 B/op	    2511 allocs/op
-BenchmarkGOJA/array_pop.js-2                      	   17506	    299297 ns/op	   51387 B/op	    1510 allocs/op
-BenchmarkGOJA/array_prop_create.js-2              	   10000	    633653 ns/op	   56186 B/op	    2405 allocs/op
-BenchmarkGOJA/array_push.js-2                     	   19221	    346003 ns/op	   29672 B/op	    1395 allocs/op
-BenchmarkGOJA/array_read.js-2                     	 3008480	      1848 ns/op	      88 B/op	      11 allocs/op
-BenchmarkGOJA/array_slice.js-2                    	   29053	    208873 ns/op	   91858 B/op	    1766 allocs/op
-BenchmarkGOJA/array_write.js-2                    	 7303704	       822.1 ns/op	       8 B/op	       1 allocs/op
-BenchmarkGOJA/date_now.js-2                       	14432445	       417.3 ns/op	      16 B/op	       1 allocs/op
-BenchmarkGOJA/empty_do_loop.js-2                  	33062257	       183.6 ns/op	       8 B/op	       0 allocs/op
-BenchmarkGOJA/empty_down_loop.js-2                	38096510	       160.2 ns/op	       8 B/op	       0 allocs/op
-BenchmarkGOJA/empty_down_loop2.js-2               	31682936	       191.7 ns/op	       8 B/op	       0 allocs/op
-BenchmarkGOJA/empty_loop.js-2                     	37699491	       160.9 ns/op	       8 B/op	       0 allocs/op
-BenchmarkGOJA/factorial10.js-2                    	       2	3281751422 ns/op	48007956 B/op	 5999879 allocs/op
-BenchmarkGOJA/float_arith.js-2                    	   10000	    534599 ns/op	   46001 B/op	    5745 allocs/op
-BenchmarkGOJA/float_toExponential.js-2            	 3012642	      2026 ns/op	     137 B/op	      11 allocs/op
-BenchmarkGOJA/float_toFixed.js-2                  	 1000000	      5881 ns/op	     577 B/op	      32 allocs/op
-BenchmarkGOJA/float_toPrecision.js-2              	 2283439	      2771 ns/op	     130 B/op	      10 allocs/op
-BenchmarkGOJA/float_toString.js-2                 	 3370122	      1868 ns/op	     125 B/op	      11 allocs/op
-BenchmarkGOJA/float_to_string.js-2                	 3417759	      1746 ns/op	     173 B/op	      14 allocs/op
-BenchmarkGOJA/func_call.js-2                      	 5897538	       993.3 ns/op	      40 B/op	       4 allocs/op
-BenchmarkGOJA/func_closure_call.js-2              	 6088237	       986.7 ns/op	      40 B/op	       4 allocs/op
-BenchmarkGOJA/global_destruct.js-2                	 1000000	      6972 ns/op	    1296 B/op	      24 allocs/op
-BenchmarkGOJA/global_func_call.js-2               	 5392858	      1112 ns/op	      40 B/op	       4 allocs/op
-BenchmarkGOJA/global_read.js-2                    	10146439	       594.8 ns/op	       8 B/op	       0 allocs/op
-BenchmarkGOJA/global_write.js-2                   	 4980040	      1206 ns/op	     200 B/op	       5 allocs/op
-BenchmarkGOJA/int_arith.js-2                      	   18612	    327993 ns/op	   21824 B/op	    2722 allocs/op
-BenchmarkGOJA/int_toString.js-2                   	 4685414	      2100 ns/op	      69 B/op	       5 allocs/op
-BenchmarkGOJA/int_to_string.js-2                  	 5580740	      1108 ns/op	      75 B/op	       7 allocs/op
-BenchmarkGOJA/int_to_string2.js-2                 	 6969732	       864.6 ns/op	     112 B/op	       7 allocs/op
-BenchmarkGOJA/local_destruct.js-2                 	 1813131	      3334 ns/op	     912 B/op	      16 allocs/op
-BenchmarkGOJA/map_set_bigint.js-2                 	    3284	   1897682 ns/op	  246602 B/op	    8513 allocs/op
-BenchmarkGOJA/map_set_int.js-2                    	    5715	   1329125 ns/op	  150630 B/op	    2517 allocs/op
-BenchmarkGOJA/map_set_string.js-2                 	    3705	   1615609 ns/op	  195546 B/op	    6317 allocs/op
-BenchmarkGOJA/math_min.js-2                       	   14818	    545417 ns/op	   11969 B/op	    1491 allocs/op
-BenchmarkGOJA/prop_clone.js-2                     	  353251	     22699 ns/op	    6048 B/op	     144 allocs/op
-BenchmarkGOJA/prop_create.js-2                    	  690394	     11786 ns/op	    3296 B/op	      16 allocs/op
-BenchmarkGOJA/prop_delete.js-2                    	  274321	     25563 ns/op	    6000 B/op	     143 allocs/op
-BenchmarkGOJA/prop_read.js-2                      	 7701123	       777.8 ns/op	      40 B/op	       4 allocs/op
-BenchmarkGOJA/prop_update.js-2                    	 5252659	      1146 ns/op	      40 B/op	       4 allocs/op
-BenchmarkGOJA/prop_write.js-2                     	 9995172	       602.9 ns/op	       8 B/op	       1 allocs/op
-BenchmarkGOJA/regexp_ascii.js-2                   	    1765	   3434021 ns/op	 1414864 B/op	   19747 allocs/op
-BenchmarkGOJA/regexp_utf16.js-2                   	     979	   7753020 ns/op	 1510455 B/op	   21748 allocs/op
-BenchmarkGOJA/string_build1.js-2                  	   18266	    330246 ns/op	   53648 B/op	    1779 allocs/op
-BenchmarkGOJA/string_build1x.js-2                 	   15626	    376338 ns/op	   53648 B/op	    1779 allocs/op
-BenchmarkGOJA/string_build2.js-2                  	   18156	    330858 ns/op	   53648 B/op	    1779 allocs/op
-BenchmarkGOJA/string_build2c.js-2                 	   15262	    328849 ns/op	   53849 B/op	    1763 allocs/op
-BenchmarkGOJA/string_build3.js-2                  	   15498	    434583 ns/op	   69120 B/op	    2746 allocs/op
-BenchmarkGOJA/string_build4.js-2                  	   15102	    360772 ns/op	   53648 B/op	    1780 allocs/op
-BenchmarkGOJA/string_build_large1.js-2            	     868	   8004528 ns/op	 1118003 B/op	   39752 allocs/op
-BenchmarkGOJA/string_build_large2.js-2            	     721	   8261406 ns/op	 1437910 B/op	   59746 allocs/op
-BenchmarkGOJA/string_to_float.js-2                	 9264843	       751.8 ns/op	      88 B/op	       5 allocs/op
-BenchmarkGOJA/string_to_int.js-2                  	13920416	       633.1 ns/op	      40 B/op	       4 allocs/op
-BenchmarkGOJA/typed_array_read.js-2               	 3652896	      1645 ns/op	      88 B/op	      11 allocs/op
-BenchmarkGOJA/typed_array_write.js-2              	 4079962	      1472 ns/op	     167 B/op	      20 allocs/op
-BenchmarkV8/CCGO/Richards-2                       	     361	  16554332 ns/op	       1 B/op	       0 allocs/op
-BenchmarkV8/CCGO/DeltaBlue-2                      	     182	  32731927 ns/op	       2 B/op	       0 allocs/op
-BenchmarkV8/CCGO/Encrypt-2                        	     339	  17632714 ns/op	       1 B/op	       0 allocs/op
-BenchmarkV8/CCGO/Decrypt-2                        	      18	 330933742 ns/op	      15 B/op	       0 allocs/op
-BenchmarkV8/CCGO/RayTrace-2                       	      36	 164997983 ns/op	      13 B/op	       0 allocs/op
-BenchmarkV8/CCGO/Earley-2                         	     216	  27789042 ns/op	       1 B/op	       0 allocs/op
-BenchmarkV8/CCGO/Boyer-2                          	      13	 393230708 ns/op	     179 B/op	       0 allocs/op
-BenchmarkV8/CCGO/RegExp-2                         	       9	 563248781 ns/op	      31 B/op	       0 allocs/op
-BenchmarkV8/CCGO/Splay-2                          	     729	   8257490 ns/op	       0 B/op	       0 allocs/op
-BenchmarkV8/CCGO/NavierStokes-2                   	      21	 265788610 ns/op	      14 B/op	       0 allocs/op
-BenchmarkV8/GOJA/Richards-2                       	     194	  30735334 ns/op	   92135 B/op	    9194 allocs/op
-BenchmarkV8/GOJA/DeltaBlue-2                      	     122	  48578817 ns/op	 1460565 B/op	   21044 allocs/op
-BenchmarkV8/GOJA/Encrypt-2                        	      63	  91567511 ns/op	 8368314 B/op	 1034468 allocs/op
-BenchmarkV8/GOJA/Decrypt-2                        	       3	2343657349 ns/op	149277421 B/op	18630795 allocs/op
-BenchmarkV8/GOJA/RayTrace-2                       	      12	 494822200 ns/op	132158126 B/op	 2416175 allocs/op
-BenchmarkV8/GOJA/Earley-2                         	      97	  94588794 ns/op	16061757 B/op	  224505 allocs/op
-BenchmarkV8/GOJA/Boyer-2                          	       5	1092458839 ns/op	166210932 B/op	 3081523 allocs/op
-BenchmarkV8/GOJA/RegExp-2                         	       7	 728656794 ns/op	82218202 B/op	 1174024 allocs/op
-BenchmarkV8/GOJA/Splay-2                          	     321	  20964470 ns/op	 5293578 B/op	   75730 allocs/op
-BenchmarkV8/GOJA/NavierStokes-2                   	       4	1366683350 ns/op	130746930 B/op	16341975 allocs/op
-BenchmarkV8/QJS/Richards-2                        	     187	  32018476 ns/op	   21966 B/op	       0 allocs/op
-BenchmarkV8/QJS/DeltaBlue-2                       	     100	  53675146 ns/op	   69011 B/op	       0 allocs/op
-BenchmarkV8/QJS/RayTrace-2                        	      13	 418104975 ns/op	   21692 B/op	       4 allocs/op
-BenchmarkV8/QJS/RegExp-2                          	       3	1846916483 ns/op	   99392 B/op	      17 allocs/op
-BenchmarkV8/QJS/Splay-2                           	     422	  14702320 ns/op	     726 B/op	       0 allocs/op
-BenchmarkV8/QJS/NavierStokes-2                    	       6	 873179548 ns/op	   29245 B/op	       8 allocs/op
+BenchmarkCCGO/array_for.js-2         	  800042	      7446 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_for_in.js-2      	  221954	     26794 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_for_of.js-2      	  407955	     14714 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_hole_length_decr.js-2         	   21870	    279477 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_length_decr.js-2              	   27645	    215640 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_pop.js-2                      	   25185	    238461 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_prop_create.js-2              	   74198	     81349 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_push.js-2                     	   43386	    135673 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_read.js-2                     	16091113	       371.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_slice.js-2                    	   81181	     74640 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/array_write.js-2                    	18461991	       322.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/date_now.js-2                       	14294667	       423.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/empty_do_loop.js-2                  	171519640	        35.03 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/empty_down_loop.js-2                	171735846	        34.93 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/empty_down_loop2.js-2               	141255212	        42.44 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/empty_loop.js-2                     	169755452	        35.31 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/factorial10.js-2                    	       4	1609978345 ns/op	     320 B/op	       1 allocs/op
+BenchmarkCCGO/float_arith.js-2                    	   73384	     81661 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/float_toExponential.js-2            	 3582885	      1680 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/float_toFixed.js-2                  	 3956918	      1537 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/float_toPrecision.js-2              	 3626540	      1664 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/float_toString.js-2                 	 2504300	      2367 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/float_to_string.js-2                	 2955355	      2004 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/func_call.js-2                      	11021352	       543.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/func_closure_call.js-2              	10670114	       561.2 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/global_destruct.js-2                	 3243614	      1848 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/global_func_call.js-2               	10295962	       582.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/global_read.js-2                    	42606426	       140.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/global_write.js-2                   	38997408	       151.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/int_arith.js-2                      	   86222	     69459 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/int_toString.js-2                   	 5663000	      1063 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/int_to_string.js-2                  	 8123295	       739.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/int_to_string2.js-2                 	 9199833	       658.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/local_destruct.js-2                 	 2911953	      2059 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/map_set_bigint.js-2                 	    5672	   1055015 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/map_set_int.js-2                    	    8360	    715628 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/map_set_string.js-2                 	    4483	   1327642 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/math_min.js-2                       	   24694	    242995 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/prop_clone.js-2                     	 1000000	      5408 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/prop_create.js-2                    	 1307967	      4594 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/prop_delete.js-2                    	  727371	      8228 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/prop_read.js-2                      	28656342	       208.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/prop_update.js-2                    	21462751	       279.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/prop_write.js-2                     	34850270	       171.8 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/regexp_ascii.js-2                   	    6300	    952726 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/regexp_utf16.js-2                   	    6134	    976923 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_build1.js-2                  	   49198	    122064 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_build1x.js-2                 	   49158	    122095 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_build2.js-2                  	   24952	    240490 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_build2c.js-2                 	   46702	    128554 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_build3.js-2                  	   28254	    213082 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_build4.js-2                  	   23748	    252635 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_build_large1.js-2            	    1095	   5461478 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_build_large2.js-2            	    1111	   5395033 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_to_float.js-2                	13147731	       456.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/string_to_int.js-2                  	16600172	       362.8 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/typed_array_read.js-2               	13243582	       452.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCCGO/typed_array_write.js-2              	12110750	       497.2 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/array_for.js-2                       	  280201	     21349 ns/op	       1 B/op	       0 allocs/op
+BenchmarkQJS/array_for_in.js-2                    	  130180	     45857 ns/op	       3 B/op	       0 allocs/op
+BenchmarkQJS/array_for_of.js-2                    	  322179	     18614 ns/op	       1 B/op	       0 allocs/op
+BenchmarkQJS/array_hole_length_decr.js-2          	   13533	    442733 ns/op	      41 B/op	       0 allocs/op
+BenchmarkQJS/array_length_decr.js-2               	   18172	    330169 ns/op	      31 B/op	       0 allocs/op
+BenchmarkQJS/array_pop.js-2                       	   23090	    259849 ns/op	      24 B/op	       0 allocs/op
+BenchmarkQJS/array_prop_create.js-2               	   17478	    343201 ns/op	      29 B/op	       0 allocs/op
+BenchmarkQJS/array_push.js-2                      	   25329	    233364 ns/op	      22 B/op	       0 allocs/op
+BenchmarkQJS/array_read.js-2                      	 4657452	      1288 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/array_slice.js-2                     	   73207	     81984 ns/op	       7 B/op	       0 allocs/op
+BenchmarkQJS/array_write.js-2                     	 2288470	      2622 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/date_now.js-2                        	11862228	       459.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/empty_do_loop.js-2                   	67421023	        88.78 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/empty_down_loop.js-2                 	69613362	        85.88 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/empty_down_loop2.js-2                	44968088	       133.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/empty_loop.js-2                      	66609705	        89.96 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/factorial10.js-2                     	       2	2814661226 ns/op	  135680 B/op	      27 allocs/op
+BenchmarkQJS/float_arith.js-2                     	   24753	    242290 ns/op	      20 B/op	       0 allocs/op
+BenchmarkQJS/float_toExponential.js-2             	 2265244	      2670 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/float_toFixed.js-2                   	 2452946	      2452 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/float_toPrecision.js-2               	 2315494	      2605 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/float_toString.js-2                  	 1702838	      3473 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/float_to_string.js-2                 	 1960786	      3018 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/func_call.js-2                       	 7938854	       755.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/func_closure_call.js-2               	 7962561	       752.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/global_destruct.js-2                 	 1000000	      5124 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/global_func_call.js-2                	 6594453	       909.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/global_read.js-2                     	14091356	       425.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/global_write.js-2                    	13603020	       441.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/int_arith.js-2                       	   32577	    184145 ns/op	      15 B/op	       0 allocs/op
+BenchmarkQJS/int_toString.js-2                    	 4914418	      1227 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/int_to_string.js-2                   	 6937849	       861.8 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/int_to_string2.js-2                  	 6286680	       959.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/local_destruct.js-2                  	  344793	     17322 ns/op	       1 B/op	       0 allocs/op
+BenchmarkQJS/map_set_bigint.js-2                  	     196	  30389867 ns/op	    2596 B/op	       0 allocs/op
+BenchmarkQJS/map_set_int.js-2                     	     351	  17052095 ns/op	    1449 B/op	       0 allocs/op
+BenchmarkQJS/map_set_string.js-2                  	    3656	   1634880 ns/op	     139 B/op	       0 allocs/op
+BenchmarkQJS/math_min.js-2                        	   18200	    331774 ns/op	      27 B/op	       0 allocs/op
+BenchmarkQJS/prop_clone.js-2                      	  665704	      8946 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/prop_create.js-2                     	  574800	     10407 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/prop_delete.js-2                     	  424578	     14052 ns/op	       1 B/op	       0 allocs/op
+BenchmarkQJS/prop_read.js-2                       	12280213	       487.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/prop_update.js-2                     	 7413951	       820.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/prop_write.js-2                      	15517794	       386.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/regexp_ascii.js-2                    	    1323	   4525303 ns/op	     421 B/op	       0 allocs/op
+BenchmarkQJS/regexp_utf16.js-2                    	    1321	   4528753 ns/op	     422 B/op	       0 allocs/op
+BenchmarkQJS/string_build1.js-2                   	   16627	    361962 ns/op	      30 B/op	       0 allocs/op
+BenchmarkQJS/string_build1x.js-2                  	   16359	    366676 ns/op	      31 B/op	       0 allocs/op
+BenchmarkQJS/string_build2.js-2                   	   15108	    397410 ns/op	      34 B/op	       0 allocs/op
+BenchmarkQJS/string_build2c.js-2                  	   15349	    390864 ns/op	      33 B/op	       0 allocs/op
+BenchmarkQJS/string_build3.js-2                   	   15040	    398691 ns/op	      34 B/op	       0 allocs/op
+BenchmarkQJS/string_build4.js-2                   	   14749	    406573 ns/op	      34 B/op	       0 allocs/op
+BenchmarkQJS/string_build_large1.js-2             	     128	  46635486 ns/op	   19059 B/op	       0 allocs/op
+BenchmarkQJS/string_build_large2.js-2             	      81	  72194355 ns/op	   30117 B/op	       0 allocs/op
+BenchmarkQJS/string_to_float.js-2                 	 9097892	       660.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/string_to_int.js-2                   	10202764	       590.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/typed_array_read.js-2                	 4616952	      1300 ns/op	       0 B/op	       0 allocs/op
+BenchmarkQJS/typed_array_write.js-2               	 2240529	      2656 ns/op	       0 B/op	       0 allocs/op
+BenchmarkGOJA/array_for.js-2                      	  223848	     26655 ns/op	     672 B/op	      79 allocs/op
+BenchmarkGOJA/array_for_in.js-2                   	   63975	    111520 ns/op	   24977 B/op	     759 allocs/op
+BenchmarkGOJA/array_for_of.js-2                   	  246286	     24286 ns/op	     920 B/op	      84 allocs/op
+BenchmarkGOJA/array_hole_length_decr.js-2         	   14401	    416589 ns/op	   65053 B/op	    1750 allocs/op
+BenchmarkGOJA/array_length_decr.js-2              	   10000	    655958 ns/op	  102888 B/op	    2511 allocs/op
+BenchmarkGOJA/array_pop.js-2                      	   19974	    325926 ns/op	   51386 B/op	    1510 allocs/op
+BenchmarkGOJA/array_prop_create.js-2              	   15198	    517267 ns/op	   56185 B/op	    2405 allocs/op
+BenchmarkGOJA/array_push.js-2                     	   19318	    313108 ns/op	   29672 B/op	    1395 allocs/op
+BenchmarkGOJA/array_read.js-2                     	 3716679	      1725 ns/op	      88 B/op	      11 allocs/op
+BenchmarkGOJA/array_slice.js-2                    	   29526	    302102 ns/op	   91858 B/op	    1766 allocs/op
+BenchmarkGOJA/array_write.js-2                    	 7300418	       821.2 ns/op	       8 B/op	       1 allocs/op
+BenchmarkGOJA/date_now.js-2                       	14454158	       417.9 ns/op	      16 B/op	       1 allocs/op
+BenchmarkGOJA/empty_do_loop.js-2                  	32894800	       184.5 ns/op	       8 B/op	       0 allocs/op
+BenchmarkGOJA/empty_down_loop.js-2                	38111702	       159.6 ns/op	       8 B/op	       0 allocs/op
+BenchmarkGOJA/empty_down_loop2.js-2               	31772745	       234.2 ns/op	       8 B/op	       0 allocs/op
+BenchmarkGOJA/empty_loop.js-2                     	37651870	       203.7 ns/op	       8 B/op	       0 allocs/op
+BenchmarkGOJA/factorial10.js-2                    	       2	3306886948 ns/op	48007948 B/op	 5999879 allocs/op
+BenchmarkGOJA/float_arith.js-2                    	   10000	    536845 ns/op	   46001 B/op	    5745 allocs/op
+BenchmarkGOJA/float_toExponential.js-2            	 2962130	      2028 ns/op	     137 B/op	      11 allocs/op
+BenchmarkGOJA/float_toFixed.js-2                  	 1000000	      5817 ns/op	     577 B/op	      32 allocs/op
+BenchmarkGOJA/float_toPrecision.js-2              	 2811950	      2239 ns/op	     130 B/op	      10 allocs/op
+BenchmarkGOJA/float_toString.js-2                 	 3336332	      1781 ns/op	     125 B/op	      11 allocs/op
+BenchmarkGOJA/float_to_string.js-2                	 3376430	      1680 ns/op	     173 B/op	      14 allocs/op
+BenchmarkGOJA/func_call.js-2                      	 6035365	      1058 ns/op	      40 B/op	       4 allocs/op
+BenchmarkGOJA/func_closure_call.js-2              	 6092180	      1328 ns/op	      40 B/op	       4 allocs/op
+BenchmarkGOJA/global_destruct.js-2                	 1000000	      5179 ns/op	    1296 B/op	      24 allocs/op
+BenchmarkGOJA/global_func_call.js-2               	 5360092	      1112 ns/op	      40 B/op	       4 allocs/op
+BenchmarkGOJA/global_read.js-2                    	10168843	       595.2 ns/op	       8 B/op	       0 allocs/op
+BenchmarkGOJA/global_write.js-2                   	 4954538	      1208 ns/op	     200 B/op	       5 allocs/op
+BenchmarkGOJA/int_arith.js-2                      	   18562	    346979 ns/op	   21824 B/op	    2722 allocs/op
+BenchmarkGOJA/int_toString.js-2                   	 4664068	      1271 ns/op	      69 B/op	       5 allocs/op
+BenchmarkGOJA/int_to_string.js-2                  	 5386490	      1233 ns/op	      75 B/op	       7 allocs/op
+BenchmarkGOJA/int_to_string2.js-2                 	 6937894	      1178 ns/op	     112 B/op	       7 allocs/op
+BenchmarkGOJA/local_destruct.js-2                 	 1452198	      3549 ns/op	     912 B/op	      16 allocs/op
+BenchmarkGOJA/map_set_bigint.js-2                 	    3301	   2021047 ns/op	  246602 B/op	    8513 allocs/op
+BenchmarkGOJA/map_set_int.js-2                    	    5662	   1106812 ns/op	  150630 B/op	    2517 allocs/op
+BenchmarkGOJA/map_set_string.js-2                 	    3698	   1534318 ns/op	  195546 B/op	    6317 allocs/op
+BenchmarkGOJA/math_min.js-2                       	   10000	    502046 ns/op	   11969 B/op	    1491 allocs/op
+BenchmarkGOJA/prop_clone.js-2                     	  356540	     23240 ns/op	    6048 B/op	     144 allocs/op
+BenchmarkGOJA/prop_create.js-2                    	  684603	     13064 ns/op	    3296 B/op	      16 allocs/op
+BenchmarkGOJA/prop_delete.js-2                    	  272919	     32142 ns/op	    6000 B/op	     143 allocs/op
+BenchmarkGOJA/prop_read.js-2                      	 7672015	       780.0 ns/op	      40 B/op	       4 allocs/op
+BenchmarkGOJA/prop_update.js-2                    	 5240745	      1146 ns/op	      40 B/op	       4 allocs/op
+BenchmarkGOJA/prop_write.js-2                     	10001131	       602.0 ns/op	       8 B/op	       1 allocs/op
+BenchmarkGOJA/regexp_ascii.js-2                   	    1741	   3578247 ns/op	 1414769 B/op	   19747 allocs/op
+BenchmarkGOJA/regexp_utf16.js-2                   	    1212	   4944808 ns/op	 1510476 B/op	   21748 allocs/op
+BenchmarkGOJA/string_build1.js-2                  	   10000	    537232 ns/op	   53649 B/op	    1779 allocs/op
+BenchmarkGOJA/string_build1x.js-2                 	   18231	    404061 ns/op	   53648 B/op	    1779 allocs/op
+BenchmarkGOJA/string_build2.js-2                  	   15307	    330139 ns/op	   53648 B/op	    1779 allocs/op
+BenchmarkGOJA/string_build2c.js-2                 	   18244	    365484 ns/op	   53848 B/op	    1763 allocs/op
+BenchmarkGOJA/string_build3.js-2                  	   15195	    421717 ns/op	   69120 B/op	    2746 allocs/op
+BenchmarkGOJA/string_build4.js-2                  	   16654	    359962 ns/op	   53648 B/op	    1780 allocs/op
+BenchmarkGOJA/string_build_large1.js-2            	     870	   6930804 ns/op	 1118003 B/op	   39752 allocs/op
+BenchmarkGOJA/string_build_large2.js-2            	     726	  13434304 ns/op	 1437911 B/op	   59746 allocs/op
+BenchmarkGOJA/string_to_float.js-2                	 5916746	       863.7 ns/op	      88 B/op	       5 allocs/op
+BenchmarkGOJA/string_to_int.js-2                  	13870234	       432.5 ns/op	      40 B/op	       4 allocs/op
+BenchmarkGOJA/typed_array_read.js-2               	 3669817	      1652 ns/op	      88 B/op	      11 allocs/op
+BenchmarkGOJA/typed_array_write.js-2              	 4092960	      1495 ns/op	     167 B/op	      20 allocs/op
+BenchmarkV8/CCGO/Richards-2                       	     361	  16613749 ns/op	       1 B/op	       0 allocs/op
+BenchmarkV8/CCGO/DeltaBlue-2                      	     182	  32708599 ns/op	       2 B/op	       0 allocs/op
+BenchmarkV8/CCGO/Encrypt-2                        	     339	  17630379 ns/op	       1 B/op	       0 allocs/op
+BenchmarkV8/CCGO/Decrypt-2                        	      18	 330893585 ns/op	      15 B/op	       0 allocs/op
+BenchmarkV8/CCGO/RayTrace-2                       	      36	 164738288 ns/op	       7 B/op	       0 allocs/op
+BenchmarkV8/CCGO/Earley-2                         	     216	  27775585 ns/op	       2 B/op	       0 allocs/op
+BenchmarkV8/CCGO/Boyer-2                          	      13	 393422890 ns/op	     179 B/op	       0 allocs/op
+BenchmarkV8/CCGO/RegExp-2                         	       9	 562979158 ns/op	      31 B/op	       0 allocs/op
+BenchmarkV8/CCGO/Splay-2                          	     735	   8170703 ns/op	       0 B/op	       0 allocs/op
+BenchmarkV8/CCGO/NavierStokes-2                   	      21	 268664084 ns/op	      13 B/op	       0 allocs/op
+BenchmarkV8/GOJA/Richards-2                       	     193	  30942804 ns/op	   92135 B/op	    9194 allocs/op
+BenchmarkV8/GOJA/DeltaBlue-2                      	     122	  48718437 ns/op	 1460564 B/op	   21044 allocs/op
+BenchmarkV8/GOJA/Encrypt-2                        	      63	 111645130 ns/op	 8368317 B/op	 1034468 allocs/op
+BenchmarkV8/GOJA/Decrypt-2                        	       3	1945122071 ns/op	149277426 B/op	18630795 allocs/op
+BenchmarkV8/GOJA/RayTrace-2                       	      12	 636982210 ns/op	132158142 B/op	 2416175 allocs/op
+BenchmarkV8/GOJA/Earley-2                         	      97	  61775270 ns/op	16061754 B/op	  224505 allocs/op
+BenchmarkV8/GOJA/Boyer-2                          	       5	1085298775 ns/op	166210942 B/op	 3081523 allocs/op
+BenchmarkV8/GOJA/RegExp-2                         	       7	 735620575 ns/op	82203704 B/op	 1174029 allocs/op
+BenchmarkV8/GOJA/Splay-2                          	     318	  20761980 ns/op	 5293570 B/op	   75729 allocs/op
+BenchmarkV8/GOJA/NavierStokes-2                   	       4	1369137064 ns/op	130746942 B/op	16341975 allocs/op
+BenchmarkV8/QJS/Richards-2                        	     187	  32024707 ns/op	   21965 B/op	       0 allocs/op
+BenchmarkV8/QJS/DeltaBlue-2                       	     100	  53664605 ns/op	   69009 B/op	       0 allocs/op
+BenchmarkV8/QJS/RayTrace-2                        	      13	 416928839 ns/op	   21676 B/op	       3 allocs/op
+BenchmarkV8/QJS/RegExp-2                          	       3	1841960962 ns/op	   99392 B/op	      17 allocs/op
+BenchmarkV8/QJS/Splay-2                           	     422	  14708742 ns/op	     726 B/op	       0 allocs/op
+BenchmarkV8/QJS/NavierStokes-2                    	       6	 877163175 ns/op	   29216 B/op	       8 allocs/op
 PASS
-ok  	modernc.org/quickjs/compare	1579.869s
+ok  	modernc.org/quickjs/compare	1552.197s
 
 V8 benchmark suite v7
                                 arg        CCGO        GOJA         QJS
 -----------------------------------------------------------------------
-                            Boyer-2       1.000       2.778         n/a
-                          Decrypt-2       1.000       7.082         n/a
-                        DeltaBlue-2       1.000       1.484       1.640
-                           Earley-2       1.000       3.404         n/a
-                          Encrypt-2       1.000       5.193         n/a
-                     NavierStokes-2       1.000       5.142       3.285
-                         RayTrace-2       1.000       2.999       2.534
-                           RegExp-2       1.000       1.294       3.279
-                         Richards-2       1.000       1.857       1.934
-                            Splay-2       1.000       2.539       1.780
+                            Boyer-2       1.000       2.759         n/a
+                          Decrypt-2       1.000       5.878         n/a
+                        DeltaBlue-2       1.000       1.489       1.641
+                           Earley-2       1.000       2.224         n/a
+                          Encrypt-2       1.000       6.333         n/a
+                     NavierStokes-2       1.000       5.096       3.265
+                         RayTrace-2       1.000       3.867       2.531
+                           RegExp-2       1.000       1.307       3.272
+                         Richards-2       1.000       1.862       1.928
+                            Splay-2       1.000       2.541       1.800
 -----------------------------------------------------------------------
-                         v8-geomean       1.000       2.942       2.316
+                         v8-geomean       1.000       2.896       2.315
                                            CCGO        GOJA         QJS
 
 QuickJS micro benchmarks
                                 arg        CCGO        GOJA         QJS
 -----------------------------------------------------------------------
-                     array_for.js-2       1.000       3.575       2.871
-                  array_for_in.js-2       1.000       4.464       1.708
-                  array_for_of.js-2       1.000       1.633       1.250
-        array_hole_length_decr.js-2       1.000       1.502       1.587
-             array_length_decr.js-2       1.000       3.065       1.549
-                     array_pop.js-2       1.000       1.256       1.098
-             array_prop_create.js-2       1.000       7.784       4.220
-                    array_push.js-2       1.000       2.555       1.723
-                    array_read.js-2       1.000       4.957       3.455
-                   array_slice.js-2       1.000       2.799       1.098
-                   array_write.js-2       1.000       2.544       8.112
-                      date_now.js-2       1.000       1.011       1.113
-                 empty_do_loop.js-2       1.000       5.235       2.539
-               empty_down_loop.js-2       1.000       4.602       2.476
-              empty_down_loop2.js-2       1.000       4.556       3.161
-                    empty_loop.js-2       1.000       4.563       2.543
-                   factorial10.js-2       1.000       2.052       1.748
-                   float_arith.js-2       1.000       6.560       2.984
-           float_toExponential.js-2       1.000       1.216       1.597
-                 float_toFixed.js-2       1.000       3.887       1.633
-             float_toPrecision.js-2       1.000       1.670       1.581
-                float_toString.js-2       1.000       0.789       1.468
-               float_to_string.js-2       1.000       0.873       1.509
-                     func_call.js-2       1.000       1.824       1.388
-             func_closure_call.js-2       1.000       1.754       1.339
-               global_destruct.js-2       1.000       3.756       2.755
-              global_func_call.js-2       1.000       1.911       1.568
-                   global_read.js-2       1.000       4.243       3.044
-                  global_write.js-2       1.000       7.934       2.901
-                     int_arith.js-2       1.000       4.721       2.651
-                  int_toString.js-2       1.000       1.966       1.161
-                 int_to_string.js-2       1.000       1.496       1.167
-                int_to_string2.js-2       1.000       1.315       1.461
-                local_destruct.js-2       1.000       1.622       8.428
-                map_set_bigint.js-2       1.000       1.796      28.776
-                   map_set_int.js-2       1.000       1.859      23.860
-                map_set_string.js-2       1.000       1.220       1.236
-                      math_min.js-2       1.000       2.247       1.363
-                    prop_clone.js-2       1.000       4.209       1.661
-                   prop_create.js-2       1.000       2.597       2.286
-                   prop_delete.js-2       1.000       3.117       1.715
-                     prop_read.js-2       1.000       3.765       2.362
-                   prop_update.js-2       1.000       4.084       2.924
-                    prop_write.js-2       1.000       3.499       2.241
-                  regexp_ascii.js-2       1.000       3.552       4.691
-                  regexp_utf16.js-2       1.000       7.917       4.646
-                 string_build1.js-2       1.000       2.695       2.943
-                string_build1x.js-2       1.000       3.080       3.001
-                 string_build2.js-2       1.000       1.375       1.651
-                string_build2c.js-2       1.000       2.555       3.038
-                 string_build3.js-2       1.000       2.040       1.871
-                 string_build4.js-2       1.000       1.424       1.605
-           string_build_large1.js-2       1.000       1.465       8.687
-           string_build_large2.js-2       1.000       1.531      13.408
-               string_to_float.js-2       1.000       1.638       1.437
-                 string_to_int.js-2       1.000       1.739       1.605
-              typed_array_read.js-2       1.000       3.625       2.832
-             typed_array_write.js-2       1.000       2.964       5.304
+                     array_for.js-2       1.000       3.580       2.867
+                  array_for_in.js-2       1.000       4.162       1.711
+                  array_for_of.js-2       1.000       1.651       1.265
+        array_hole_length_decr.js-2       1.000       1.491       1.584
+             array_length_decr.js-2       1.000       3.042       1.531
+                     array_pop.js-2       1.000       1.367       1.090
+             array_prop_create.js-2       1.000       6.359       4.219
+                    array_push.js-2       1.000       2.308       1.720
+                    array_read.js-2       1.000       4.646       3.469
+                   array_slice.js-2       1.000       4.047       1.098
+                   array_write.js-2       1.000       2.545       8.125
+                      date_now.js-2       1.000       0.986       1.085
+                 empty_do_loop.js-2       1.000       5.267       2.534
+               empty_down_loop.js-2       1.000       4.569       2.459
+              empty_down_loop2.js-2       1.000       5.518       3.134
+                    empty_loop.js-2       1.000       5.769       2.548
+                   factorial10.js-2       1.000       2.054       1.748
+                   float_arith.js-2       1.000       6.574       2.967
+           float_toExponential.js-2       1.000       1.207       1.589
+                 float_toFixed.js-2       1.000       3.785       1.595
+             float_toPrecision.js-2       1.000       1.346       1.566
+                float_toString.js-2       1.000       0.752       1.467
+               float_to_string.js-2       1.000       0.838       1.506
+                     func_call.js-2       1.000       1.947       1.391
+             func_closure_call.js-2       1.000       2.366       1.342
+               global_destruct.js-2       1.000       2.802       2.773
+              global_func_call.js-2       1.000       1.909       1.562
+                   global_read.js-2       1.000       4.242       3.032
+                  global_write.js-2       1.000       7.953       2.904
+                     int_arith.js-2       1.000       4.995       2.651
+                  int_toString.js-2       1.000       1.196       1.154
+                 int_to_string.js-2       1.000       1.667       1.165
+                int_to_string2.js-2       1.000       1.789       1.457
+                local_destruct.js-2       1.000       1.724       8.413
+                map_set_bigint.js-2       1.000       1.916      28.805
+                   map_set_int.js-2       1.000       1.547      23.828
+                map_set_string.js-2       1.000       1.156       1.231
+                      math_min.js-2       1.000       2.066       1.365
+                    prop_clone.js-2       1.000       4.297       1.654
+                   prop_create.js-2       1.000       2.844       2.265
+                   prop_delete.js-2       1.000       3.906       1.708
+                     prop_read.js-2       1.000       3.734       2.336
+                   prop_update.js-2       1.000       4.097       2.935
+                    prop_write.js-2       1.000       3.504       2.247
+                  regexp_ascii.js-2       1.000       3.756       4.750
+                  regexp_utf16.js-2       1.000       5.062       4.636
+                 string_build1.js-2       1.000       4.401       2.965
+                string_build1x.js-2       1.000       3.309       3.003
+                 string_build2.js-2       1.000       1.373       1.653
+                string_build2c.js-2       1.000       2.843       3.040
+                 string_build3.js-2       1.000       1.979       1.871
+                 string_build4.js-2       1.000       1.425       1.609
+           string_build_large1.js-2       1.000       1.269       8.539
+           string_build_large2.js-2       1.000       2.490      13.382
+               string_to_float.js-2       1.000       1.892       1.446
+                 string_to_int.js-2       1.000       1.192       1.629
+              typed_array_read.js-2       1.000       3.650       2.872
+             typed_array_write.js-2       1.000       3.007       5.342
 -----------------------------------------------------------------------
-                            geomean       1.000       2.531       2.456
+                            geomean       1.000       2.559       2.452
                                            CCGO        GOJA         QJS
